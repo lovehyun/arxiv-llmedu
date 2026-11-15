@@ -41,6 +41,24 @@
 
 
 
+
+
+## 🗓️ 2026-11-15 Weekly Digest — 3. 공정성, 신뢰도, 평가 일관성
+<small>("fairness" OR "bias" OR "reliability" OR "consistency") AND ("AI grading" OR "LLM scoring" OR "automated assessment")</small>
+
+**Reliability of Claude Code as an Agentic AI Grading System for Handwritten University Exams**  
+_Authors:_ Rayed AlGhamdi  
+_Published:_ 2026-11-09  
+[arXiv Link](https://arxiv.org/abs/2611.13217v2)
+
+## 🗓️ 2026-11-15 Weekly Digest — 2. 루브릭 기반 피드백 및 교육 평가
+<small>("rubric" OR "educational assessment" OR "formative feedback") AND ("LLM" OR "GPT" OR "foundation model")</small>
+
+**GRAP: Gender Rubric-Aware Probing for Analyzing Gender Bias in LLMs**  
+_Authors:_ Seona Seo, Geonhee Ahn, Hyunsoo Cho, Sookyung Kim  
+_Published:_ 2026-11-09  
+[arXiv Link](https://arxiv.org/abs/2611.13024v1)
+
 ## 🗓️ 2026-11-08 Weekly Digest — 2. 루브릭 기반 피드백 및 교육 평가
 <small>("rubric" OR "educational assessment" OR "formative feedback") AND ("LLM" OR "GPT" OR "foundation model")</small>
 
