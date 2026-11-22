@@ -43,6 +43,40 @@
 
 
 
+
+## 🗓️ 2026-11-22 Weekly Digest — 2. 루브릭 기반 피드백 및 교육 평가
+<small>("rubric" OR "educational assessment" OR "formative feedback") AND ("LLM" OR "GPT" OR "foundation model")</small>
+
+**From Cases to Criteria: Reusing Evaluation Knowledge for Task-Specific Rubric Generation**  
+_Authors:_ Qiyan Deng, Long-Kai Huang, Kangfei Zhao  
+_Published:_ 2026-11-19  
+[arXiv Link](https://arxiv.org/abs/2611.25903v1)
+
+**Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges**  
+_Authors:_ Chanwoo Kim, Doyun Kim, Minsoo Song, Sihyeon Lee, Chanjun Park  
+_Published:_ 2026-11-19  
+[arXiv Link](https://arxiv.org/abs/2611.25588v1)
+
+**The Coverage Selection Gap: Ranking, Not Generation, Limits LLM Rubric Construction**  
+_Authors:_ Ali Karkehabadi, Jamshid Hassanpour, Rafael E. Banchs  
+_Published:_ 2026-11-19  
+[arXiv Link](https://arxiv.org/abs/2611.25557v1)
+
+**Verifying Agents in Rubric-Graded Environments**  
+_Authors:_ Markus Dücker, Vaibhav Kumar, Yi Liu, Ronak Chaudhary, Andreas Plesner, Francisco Guzmán, Anish Athalye  
+_Published:_ 2026-11-17  
+[arXiv Link](https://arxiv.org/abs/2611.22841v1)
+
+**Generative AI and the Crisis of Higher Education Assessments: Examining 'AI-Proofing' Strategies for College-Level Assessments**  
+_Authors:_ Bonam Mingole, Davis Yadav, Hui Min Lee, S. Shyam Sundar, Amulya Yadav  
+_Published:_ 2026-11-16  
+[arXiv Link](https://arxiv.org/abs/2611.21476v1)
+
+**Rubric-Based AES with LLM Ensembles: Scoring of Student Responses in Critical Online Reasoning Using Ensembles of LLMs**  
+_Authors:_ Daniel Baumartz, Alexander Mehler, Patrick Schrottenbacher, Leon Hammerla, Sebastian Gombert  
+_Published:_ 2026-11-16  
+[arXiv Link](https://arxiv.org/abs/2611.21422v1)
+
 ## 🗓️ 2026-11-15 Weekly Digest — 3. 공정성, 신뢰도, 평가 일관성
 <small>("fairness" OR "bias" OR "reliability" OR "consistency") AND ("AI grading" OR "LLM scoring" OR "automated assessment")</small>
 
