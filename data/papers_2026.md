@@ -44,6 +44,15 @@
 
 
 
+
+## 🗓️ 2026-11-29 Weekly Digest — 2. 루브릭 기반 피드백 및 교육 평가
+<small>("rubric" OR "educational assessment" OR "formative feedback") AND ("LLM" OR "GPT" OR "foundation model")</small>
+
+**JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan**  
+_Authors:_ Shohei Hisada, Keisuke Orimo, Kenji Igarashi, Kota Sato, Masahiro Kazama, Mitsuhisa Ota, Shoko Wakamiya, Eiji Aramaki  
+_Published:_ 2026-11-25  
+[arXiv Link](https://arxiv.org/abs/2611.34024v1)
+
 ## 🗓️ 2026-11-22 Weekly Digest — 2. 루브릭 기반 피드백 및 교육 평가
 <small>("rubric" OR "educational assessment" OR "formative feedback") AND ("LLM" OR "GPT" OR "foundation model")</small>
 
