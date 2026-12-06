@@ -45,6 +45,30 @@
 
 
 
+
+## 🗓️ 2026-12-06 Weekly Digest — 2. 루브릭 기반 피드백 및 교육 평가
+<small>("rubric" OR "educational assessment" OR "formative feedback") AND ("LLM" OR "GPT" OR "foundation model")</small>
+
+**Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks**  
+_Authors:_ Jingcheng Liang, Seungyeon Jwa, Zhecheng Sheng, Shuyu Gan, Dongyeop Kang  
+_Published:_ 2026-12-03  
+[arXiv Link](https://arxiv.org/abs/2612.05418v1)
+
+**RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations**  
+_Authors:_ Manasi Sharma, Brad Kenstler, Bing Liu  
+_Published:_ 2026-12-03  
+[arXiv Link](https://arxiv.org/abs/2612.05184v1)
+
+**TableLoop: Tabularizing Multimodal Data via Rubric Evolution**  
+_Authors:_ Yutong Bi, Carson Dudley, Ege Onur Taga, Xiaofeng Liu, Samet Oymak  
+_Published:_ 2026-11-29  
+[arXiv Link](https://arxiv.org/abs/2611.40072v1)
+
+**RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning**  
+_Authors:_ Zhangyue Yin, Yufei Huang, Xiong Kuang, Zongwei Li, Hao Ma, Jirui Yang, Boyang Liu, Qiushi Sun, Helena Shunhua Zhao, Ming Zhang, Shihan Dou, Tao Gui, Xuanjing Huang, Jianfeng Yan, Fengzong Lian  
+_Published:_ 2026-11-29  
+[arXiv Link](https://arxiv.org/abs/2611.39795v1)
+
 ## 🗓️ 2026-11-29 Weekly Digest — 2. 루브릭 기반 피드백 및 교육 평가
 <small>("rubric" OR "educational assessment" OR "formative feedback") AND ("LLM" OR "GPT" OR "foundation model")</small>
 
