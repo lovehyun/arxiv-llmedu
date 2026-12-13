@@ -46,6 +46,34 @@
 
 
 
+
+
+## 🗓️ 2026-12-13 Weekly Digest — 4. AI 기반 교육 데이터 분석 (learning analytics)
+<small>("learning analytics" OR "educational measurement") AND ("GPT" OR "large language model" OR "LLM")</small>
+
+**DiscoAgent: LLM-Based Agents That Discover Context to Operationalize Theory in Trace-Based Learning Analytics**  
+_Authors:_ Dominik Glandorf, Seyed Parsa Neshaei, Fares Fawzi, Ekaterina Shved, Fatma-Betül Güres, Harvey Ngoe Kolle, Lennox Victor Ruffiner, Manuela Pineros-Rodriguez, Paola Mejia-Domenzain, Michael Hielscher, Doreen Prasse, Mrinmaya Sachan, Tanja Käser  
+_Published:_ 2026-12-09  
+[arXiv Link](https://arxiv.org/abs/2612.14896v1)
+
+## 🗓️ 2026-12-13 Weekly Digest — 2. 루브릭 기반 피드백 및 교육 평가
+<small>("rubric" OR "educational assessment" OR "formative feedback") AND ("LLM" OR "GPT" OR "foundation model")</small>
+
+**Rubric Decomposition and Text Grounding for Interpretable Educational Free-Text Scoring**  
+_Authors:_ Daniel Mora, Julian F. Lohmann, Andrea Horbach  
+_Published:_ 2026-12-10  
+[arXiv Link](https://arxiv.org/abs/2612.16506v1)
+
+**Automated Rubric-Based Grading of Handwritten Programming Examinations with Multimodal LLMs**  
+_Authors:_ Bedar Baksh Chowdhury, Khondker Bin Yamin, Md. Fahim Arefin  
+_Published:_ 2026-12-08  
+[arXiv Link](https://arxiv.org/abs/2612.13946v1)
+
+**Best-of-N Selection with Discrete Judges: Exact Analysis and Rubric Design**  
+_Authors:_ Samir Abdaljalil, Erchin Serpedin, Hasan Kurban  
+_Published:_ 2026-12-07  
+[arXiv Link](https://arxiv.org/abs/2612.10757v1)
+
 ## 🗓️ 2026-12-06 Weekly Digest — 2. 루브릭 기반 피드백 및 교육 평가
 <small>("rubric" OR "educational assessment" OR "formative feedback") AND ("LLM" OR "GPT" OR "foundation model")</small>
 
