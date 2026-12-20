@@ -48,6 +48,29 @@
 
 
 
+
+
+## 🗓️ 2026-12-20 Weekly Digest — 4. AI 기반 교육 데이터 분석 (learning analytics)
+<small>("learning analytics" OR "educational measurement") AND ("GPT" OR "large language model" OR "LLM")</small>
+
+**Multimodal Learning Analytics in Open-Ended Learning Environments**  
+_Authors:_ Gautam Biswas, Joyce H. Fonteles, Clayton Cohn, T. S. Ashwin  
+_Published:_ 2026-12-16  
+[arXiv Link](https://arxiv.org/abs/2612.26618v1)
+
+## 🗓️ 2026-12-20 Weekly Digest — 2. 루브릭 기반 피드백 및 교육 평가
+<small>("rubric" OR "educational assessment" OR "formative feedback") AND ("LLM" OR "GPT" OR "foundation model")</small>
+
+**Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams**  
+_Authors:_ Shahrzad Esmat, Sriram Chakaravarthy, Sanyukta Tuti, Aryan Mistry, Kiran Byadarhaly, Ali Jannesari, Harish Kashyap  
+_Published:_ 2026-12-17  
+[arXiv Link](https://arxiv.org/abs/2612.28801v1)
+
+**Rubric-as-a-Variable: A Large-Scale Controlled Study of Rubric Design Properties and LLM-Judge Reliability**  
+_Authors:_ Chao Li, Yingying Yu, Ruixia Sheng, Tao Wang, Bengu Wu  
+_Published:_ 2026-12-14  
+[arXiv Link](https://arxiv.org/abs/2612.22475v1)
+
 ## 🗓️ 2026-12-13 Weekly Digest — 4. AI 기반 교육 데이터 분석 (learning analytics)
 <small>("learning analytics" OR "educational measurement") AND ("GPT" OR "large language model" OR "LLM")</small>
 
