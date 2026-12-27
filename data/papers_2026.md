@@ -50,6 +50,15 @@
 
 
 
+
+## 🗓️ 2026-12-27 Weekly Digest — 2. 루브릭 기반 피드백 및 교육 평가
+<small>("rubric" OR "educational assessment" OR "formative feedback") AND ("LLM" OR "GPT" OR "foundation model")</small>
+
+**Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents**  
+_Authors:_ Erica Martin, Hosein Hasanbeig, Austin Z. Henley  
+_Published:_ 2026-12-23  
+[arXiv Link](https://arxiv.org/abs/2612.40017v1)
+
 ## 🗓️ 2026-12-20 Weekly Digest — 4. AI 기반 교육 데이터 분석 (learning analytics)
 <small>("learning analytics" OR "educational measurement") AND ("GPT" OR "large language model" OR "LLM")</small>
 
